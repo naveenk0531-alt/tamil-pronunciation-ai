@@ -1,0 +1,9 @@
+{
+  "name": "tamil-pronunciation-ai",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Multilingual pronunciation rendered in Tamil script",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "dependencies": { "express": "^4.21.2" }
+}
